@@ -1,0 +1,136 @@
+.wrapper{
+    margin: auto;
+}
+
+body {
+    background-color: rgb(51, 45, 45);
+}
+
+/*toubu*/
+.header {
+    height: 125px;
+    background-color: rgb(207, 204, 204);
+
+}
+
+.header .wrapper{
+    padding-top: 5px;
+    display: flex;
+}
+
+/*logo*/
+.logo h1 {
+    display: block;
+    width: 220px;
+    height: 92px;
+    background-image:url(../ima/logo.jpg);
+    font-size: 0;
+
+}
+
+
+/* 导航 */
+.nav {
+    margin-left: 102px;
+    margin-top: 50PX;
+
+}
+
+li{list-style: none;
+}
+
+.nav ul {
+    display: flex;
+}
+
+.nav li {
+  margin-right:24px ;
+}
+
+.nav li a {
+    padding: 8px 10px;
+    line-height: 27px ;
+    font-size: 25px;
+    text-decoration: none;
+    color: black;
+    font-family: "微软雅黑";
+    font-weight: bold;
+    
+}
+
+ /* .nav li .active */
+.nav li a:hover {
+    border-bottom: 3px solid rgb(255, 255, 255);
+}
+
+/* 图片轮播 */
+.shell{
+    /* 设置元素为弹性布局 grid为网格  block为块级 */
+    display: flex;
+    overflow-x: auto;
+    padding: 25px;
+    gap: 25px;
+    align-items: flex-start;
+}
+/* 盒子大小与图片样式 */
+.shell>div{
+    block-size:500px;
+    aspect-ratio: 1;
+    background-color: rgb(213, 213, 213);
+    border-radius: 25px;
+}
+/* 图片比例 */
+.shell img{
+    height: 100%;
+    /* 图片边框圆角 四个值分别对应四个角 */
+    border-radius: 25px;
+    transition: all 0.5s;
+}
+
+/* hover鼠标悬浮 */
+.shell img :hover{
+    filter: brightness(5);
+}
+
+::-webkit-scrollbar{
+    height: 10px;
+}
+
+::-webkit-scrollbar-thumb{
+    background-color: azure;
+    border-radius: 25px;
+    box-shadow: 0px 0px 25px #999;
+}
+
+.text{
+    text-align: center;
+    color: rgb(179, 210, 199);     
+}
+
+.tx{
+    text-align: center;
+    color: rgb(179,210,199);
+}
+
+.p1{
+    /* 首行缩进 */
+    text-indent: 2em;
+    color:rgb(133, 124, 124) ;
+}
+
+.p2{
+    text-indent: 2em;
+     color:rgb(133, 124, 124) ;
+
+}
+
+.p3{
+    text-indent: 2em;
+    color:rgb(133, 124, 124) ;
+}
+
+.mv{
+    margin-left: 600px;
+    color: rgb(66, 145, 120); 
+   
+}
